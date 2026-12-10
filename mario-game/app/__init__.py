@@ -1,1 +1,0 @@
-"""Mario game backend package."""
