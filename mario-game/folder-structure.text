@@ -1,0 +1,28 @@
+mario-game/
+├── app/
+│   ├── __init__.py
+│   ├── main.py          # FastAPI app, / route, static mount
+│   ├── routes.py        # APIRouter: /api/* endpoints + Pydantic models
+│   └── database.py      # MongoDB data layer (pymongo)
+├── static/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── config.js     # CONFIG: tile size, grid, physics constants, palette
+│   │   ├── physics.js    # AABB collision helpers (rectsOverlap, tileAt)
+│   │   ├── input.js      # Keyboard/touch input (Input)
+│   │   ├── audio.js      # Web Audio SFX + music (Sound)
+│   │   ├── api.js        # Fetch client for the backend API (Api)
+│   │   ├── render.js     # Canvas renderer (Renderer class)
+│   │   ├── ui.js         # HUD + overlay management (UI)
+│   │   └── game.js       # Game state machine, fixed-step loop, scoring
+│   └── assets/           # (empty; reserved for image/audio assets)
+├── templates/
+│   └── index.html        # Single-page shell (canvas + HUD + overlay)
+├── requirements.txt      # fastapi, uvicorn, pydantic, pymongo, python-dotenv, pytest, httpx
+├── .env                  # git-ignored; holds MONGO_URI / MONGO_DB_NAME (no .env.example present)
+├── .gitignore
+├── features.text         # Feature checklist (reference doc)
+├── PROJECT_REPORT.md
+├── README.md
+└── folder-structure.text
